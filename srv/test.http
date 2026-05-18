@@ -1,0 +1,5 @@
+GET http://localhost:4004/odata/v4/cdsservice/poworklist/$metadata
+GET http://localhost:4004/odata/v4/cdsservice/ProductOrders
+GET http://localhost:4004/odata/v4/cdsservice/ProductAggratio
+GET http://localhost:4004/odata/v4/cdsservice/poworklist?$top=10
+GET http://localhost:4004/odata/v4/cdsservice/ProductOrders?$filter=ProductID eq '10'
